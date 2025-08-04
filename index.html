@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matias Scandura | Emprendedor Digital</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Montserrat', Arial, sans-serif;
+      background: #f4f8fb;
+      color: #222;
+      overflow-x: hidden;
+    }
+    header {
+      position: relative;
+      background: linear-gradient(120deg, #003366 60%, #00b4d8 100%);
+      color: #fff;
+      text-align: center;
+      padding: 80px 20px 120px 20px;
+      overflow: hidden;
+    }
+    header h1 {
+      font-size: 3em;
+      margin: 0 0 10px 0;
+      letter-spacing: 2px;
+    }
+    header p {
+      font-size: 1.3em;
+      margin: 0 0 20px 0;
+      font-style: italic;
+      color: #e0e0e0;
+    }
+    .section {
+      max-width: 900px;
+      margin: 40px auto;
+      background: #fff;
+      border-radius: 18px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+      padding: 40px 30px;
+      position: relative;
+      z-index: 2;
+    }
+    .section h2 {
+      color: #0077b6;
+      margin-top: 0;
+      font-size: 2em;
+      margin-bottom: 18px;
+    }
+    .section ul {
+      padding-left: 20px;
+      margin: 0 0 20px 0;
+    }
+    .section ul li {
+      margin-bottom: 10px;
+      font-size: 1.1em;
+    }
+    .idiomas {
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+    .idioma-card {
+      background: #e0f7fa;
+      border-radius: 10px;
+      padding: 15px 25px;
+      min-width: 180px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+      font-size: 1.1em;
+    }
+    .ventajas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+    .ventaja {
+      background: #f1f8e9;
+      border-left: 6px solid #00b4d8;
+      border-radius: 8px;
+      padding: 15px 20px;
+      flex: 1 1 220px;
+      font-size: 1.05em;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    }
+    .contacto-btn, .whatsapp-btn {
+      display: inline-block;
+      background: linear-gradient(90deg, #00b4d8, #0077b6);
+      color: #fff;
+      font-weight: bold;
+      padding: 16px 38px;
+      border-radius: 30px;
+      font-size: 1.2em;
+      text-decoration: none;
+      margin-top: 30px;
+      box-shadow: 0 4px 16px rgba(0,180,216,0.15);
+      transition: background 0.2s, transform 0.2s;
+      margin-right: 10px;
+    }
+    .contacto-btn:hover, .whatsapp-btn:hover {
+      background: linear-gradient(90deg, #0077b6, #00b4d8);
+      transform: scale(1.04);
+    }
+    .contact-info {
+      margin-top: 18px;
+      color: #888;
+      font-size: 1em;
+    }
+    @media (max-width: 700px) {
+      .section { padding: 25px 8px; }
+      .idiomas, .ventajas { flex-direction: column; gap: 12px; }
+      header h1 { font-size: 2em; }
+      .contacto-btn, .whatsapp-btn { width: 90%; margin-bottom: 10px; }
+    }
+    #particles-js {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      left: 0; top: 0;
+      z-index: 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div id="particles-js"></div>
+    <h1>Matias Scandura</h1>
+    <p>Emprendedor Digital | Especialista en IA | 14 años</p>
+    <p style="font-size:1.1em; color:#b2ebf2;">
+      Nacido en Chile, viví en Orlando (EE.UU.), ahora en España.<br>
+      Español nativo, inglés casi perfecto, portugués intermedio.
+    </p>
+  </header>
+
+  <div class="section">
+    <h2>Sobre mí</h2>
+    <p>
+      ¡Hola! Soy Matias, un joven emprendedor de 14 años con una enorme motivación por aprender, crear y ayudar a otros a crecer. Nací en Chile, viví dos años en Orlando, Estados Unidos, donde aprendí inglés y portugués, y actualmente vivo en España. Desde muy chico me apasiona la tecnología, el diseño de ropa y la programación, y hoy combino todo eso con el poder de la inteligencia artificial para ofrecer servicios modernos, rápidos y de alta calidad.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2>Idiomas</h2>
+    <div class="idiomas">
+      <div class="idioma-card">🇪🇸 Español<br><span style="color:#0077b6;">Nativo</span></div>
+      <div class="idioma-card">🇺🇸 Inglés<br><span style="color:#0077b6;">Casi perfecto</span></div>
+      <div class="idioma-card">🇧🇷 Portugués<br><span style="color:#0077b6;">Intermedio</span></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>¿Qué puedo hacer por ti?</h2>
+    <ul>
+      <li>🎨 <b>Diseño de logos y branding:</b> Identidades visuales únicas usando IA y creatividad.</li>
+      <li>📝 <b>Generación de textos:</b> Artículos, blogs, descripciones de productos, resúmenes, cartas de presentación y más.</li>
+      <li>🎬 <b>Videos y edición básica:</b> Videos cortos para redes sociales, reels, intros y más.</li>
+      <li>💻 <b>Páginas web y landing pages:</b> Sitios simples, modernos y funcionales, potenciados por IA.</li>
+      <li>🤖 <b>Prompts personalizados:</b> Para ChatGPT, Midjourney, DALL-E y otras IA.</li>
+      <li>🌐 <b>Traducción y redacción:</b> Español, inglés y portugués.</li>
+      <li>💡 <b>Ideas creativas y consultoría joven:</b> Si buscas una visión fresca y diferente, puedo ayudarte a innovar.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>¿Por qué trabajar conmigo?</h2>
+    <div class="ventajas">
+      <div class="ventaja">⚡ Entregas rápidas y comunicación constante</div>
+      <div class="ventaja">🚀 Creatividad joven y visión moderna</div>
+      <div class="ventaja">🤖 Uso de las mejores herramientas de IA</div>
+      <div class="ventaja">💯 Compromiso total con cada proyecto</div>
+      <div class="ventaja">🌟 ¡Siempre busco superar expectativas!</div>
+    </div>
+  </div>
+
+  <div class="section" style="text-align:center;">
+    <h2>Mi objetivo</h2>
+    <p>
+      Generar ingresos para fundar mis primeras empresas y demostrar que la edad no es un límite para crear cosas grandes.<br>
+      Si buscas alguien con energía, ideas nuevas y muchas ganas de trabajar, <b>¡escríbeme!</b>
+    </p>
+    <a class="contacto-btn" href="mailto:matiasscandurapatuelli@gmail.com" target="_blank">Contactar por Email</a>
+    <a class="whatsapp-btn" href="https://wa.me/34610550530" target="_blank" style="background:linear-gradient(90deg,#25d366,#128c7e);margin-top:30px;">
+      Contactar por WhatsApp
+    </a>
+    <div class="contact-info">
+      <b>Email:</b> matiasscandurapatuelli@gmail.com<br>
+      <b>WhatsApp:</b> +34 610 550 530
+    </div>
+    <p style="margin-top:18px; color:#888; font-size:0.95em;">
+      ¿Listo para trabajar juntos? ¡Hablemos!
+    </p>
+  </div>
+
+  <!-- Particles.js animación de fondo -->
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script>
+    particlesJS("particles-js", {
+      "particles": {
+        "number": { "value": 60, "density": { "enable": true, "value_area": 800 } },
+        "color": { "value": "#00b4d8" },
+        "shape": { "type": "circle" },
+        "opacity": { "value": 0.3, "random": true },
+        "size": { "value": 6, "random": true },
+        "line_linked": { "enable": true, "distance": 150, "color": "#fff", "opacity": 0.2, "width": 1 },
+        "move": { "enable": true, "speed": 2, "direction": "none", "random": false, "straight": false, "out_mode": "out" }
+      },
+      "interactivity": {
+        "detect_on": "canvas",
+        "events": {
+          "onhover": { "enable": true, "mode": "repulse" },
+          "onclick": { "enable": true, "mode": "push" }
+        },
+        "modes": {
+          "repulse": { "distance": 100, "duration": 0.4 },
+          "push": { "particles_nb": 4 }
+        }
+      },
+      "retina_detect": true
+    });
+  </script>
+</body>
+</html>
